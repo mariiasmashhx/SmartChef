@@ -45,7 +45,7 @@ def classify_image(image: Image.Image, model, idx_to_class, top_k=5) -> List[str
     return recognized_items
 api_base_url = "http://backend:8000"
 st.set_page_config(layout="wide")
-st.title("CookWizard: Мастер Рецептов")
+st.title("SmartChef: Мастер Рецептов")
 st.markdown("---")
 @st.cache_data
 def get_all_recipes_data() -> List[str]:

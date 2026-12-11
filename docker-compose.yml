@@ -27,7 +27,7 @@ services:
       - API_PORT=8000
     env_file: .env  
     restart: unless-stopped
-    container_name: cookwizard
+    container_name: smartchef-bot
     depends_on:
       postgres:
         condition: service_healthy

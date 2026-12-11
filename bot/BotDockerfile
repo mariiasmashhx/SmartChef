@@ -8,4 +8,4 @@ RUN apt-get update && apt-get install -y \
 COPY bot_requirements.txt .
 RUN pip install --no-cache-dir -r bot_requirements.txt
 COPY . .
-CMD ["python", "CookWizardBot.py"]
+CMD ["python", "SmartChefBot.py"]

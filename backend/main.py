@@ -8,7 +8,7 @@ from database import engine, get_db
 
 models.Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="CookWizard API")
+app = FastAPI(title="SmartChef API")
 
 app.router.redirect_slashes = False
 
@@ -131,7 +131,7 @@ def health_check():
 @app.get("/")
 def root():
     return {
-        "message": "CookWizard API v3",
+        "message": "SmartChef API v3",
         "endpoints": {
             "search": "/api/search?ingredients=chicken,potato&title=курица",
             "search_by_title": "/api/search/title/{title_part}",
